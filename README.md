@@ -38,6 +38,7 @@ LICENSING.md            licensing notes, including what we cannot ship
 | `packages/twad` | twad | [twad-rs/twad](https://github.com/twad-rs/twad) | 0.30.0 | `twad` — never built, see below |
 | `packages/woeusb-ng` | woeusb-ng | [WoeUSB/WoeUSB-ng](https://github.com/WoeUSB/WoeUSB-ng) | 0.2.10 | `woeusb-ng` — never built, see below |
 | `packages/tztracker` | tztracker | [corngoblin/TzTracker](https://github.com/corngoblin/TzTracker) (private) | 1.5.5 | `tztracker` — uploaded SRPM, see its README |
+| `packages/ferah-shell` | ferah-shell | [corngoblin/ferah-shell](https://github.com/corngoblin/ferah-shell) (private) | 52.15 | `ferah-shell` — uploaded SRPM, see its README |
 | `packages/sunshine` | sunshine | [LizardByte/Sunshine](https://github.com/LizardByte/Sunshine) | 2025.628.4510 | not published |
 | `packages/ymir` | ymir | [StrikerX3/Ymir](https://github.com/StrikerX3/Ymir) | 0.1.7 | not published |
 
