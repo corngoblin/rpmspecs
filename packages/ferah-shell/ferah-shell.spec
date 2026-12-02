@@ -2,7 +2,7 @@
 %global extdir %{_datadir}/gnome-shell/extensions/%{uuid}
 
 Name:           ferah-shell
-Version:        52.15
+Version:        52.16
 Release:        1%{?dist}
 Summary:        GNOME Shell extension with a dock, clipboard history and capture tools
 
@@ -102,6 +102,14 @@ $yarncc test:unit
 %{_datadir}/gnome-shell/extensions/%{uuid}/
 
 %changelog
+* Tue Dec 01 2026 corngoblin <corngoblin@users.noreply.github.com> - 52.16-1
+- The panel temperature follows the unit selected in GNOME Weather: the
+  'default' value of org.gnome.GWeather4 temperature-unit is passed through to
+  libgweather instead of being turned into Celsius, so a non-metric locale sees
+  the same degrees in the bar as in the Weather app.
+- Reverts 52.15's weather-pill width floor, which changed the layout for a
+  truncation theory that never reproduced; the reported symptom was the unit.
+
 * Tue Dec 01 2026 corngoblin <corngoblin@users.noreply.github.com> - 52.15-1
 - First RPM: the production extension installed system-wide under
   /usr/share/gnome-shell/extensions/ferah-shell@ferah.dev, with the GSettings
